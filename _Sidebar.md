@@ -27,4 +27,4 @@
 
 [CORS issues (incomplete)](CORS-issues)
 
-## [FAQs (incomplete)](faqs.md)
+## [FAQs (incomplete)](FAQs)
