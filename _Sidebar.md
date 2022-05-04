@@ -4,9 +4,9 @@
 
 [Virtual machine creation](Virtual-machine-creation)
 
-[SSH connection](ssh_connection.md)
+[SSH connection](SSH-connection)
 
-[Installation of server](installing_server.md)
+[Installation of server](Installation-of-server)
 
 ## Deployment
 
