@@ -2,7 +2,7 @@
 
 ## Setup
 
-[Virtual machine creation](Virtual machine creation)
+[Virtual machine creation](Virtual machine creation.md)
 
 [SSH connection](SSH connection)
 
