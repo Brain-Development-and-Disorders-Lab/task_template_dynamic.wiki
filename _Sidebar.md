@@ -6,15 +6,15 @@
 
 [SSH connection](SSH-connection)
 
-[Installation of server](Installation-of-server)
+[Server installation](Server-installation)
 
 ## Deployment
 
-[Starting the server](starting_server.md)
+[Starting the server](Starting-the-server)
 
-[Installation and configuration of Nginx](configure_nginx.md)
+[Installation and configuration of Nginx](Installation-and-configuration-of-Nginx)
 
-[Installation and configuration of Gorilla](configure_gorilla.md)
+[Configuration of Gorilla](Configuration-of-Gorilla)
 
 ## Usage
 
