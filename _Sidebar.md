@@ -18,13 +18,13 @@
 
 ## Usage
 
-[Client integration (incomplete)](usage/client_integration.md)
-[Sending requests (incomplete)](usage/sending_requests.md)
+[Client integration (incomplete)](Client-integration)
+[Sending requests (incomplete)](Sending-requests)
 
 ## Troubleshooting
 
-[Testing the server with Postman (incomplete)](troubleshooting/testing_with_postman.md)
+[Testing the server with Postman (incomplete)](Testing-the-server-with-Postman)
 
-[CORS issues (incomplete)](troubleshooting/cors.md)
+[CORS issues (incomplete)](CORS-issues)
 
 ## [FAQs (incomplete)](faqs.md)
