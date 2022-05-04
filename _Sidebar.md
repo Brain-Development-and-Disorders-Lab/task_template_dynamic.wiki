@@ -2,19 +2,19 @@
 
 ## Setup
 
-[Virtual machine creation](virtual_machine_creation)
+[Virtual machine creation](Virtual machine creation)
 
-[SSH connection](setup/ssh_connection.md)
+[SSH connection](SSH connection)
 
-[Installation of server](setup/installing_server.md)
+[Installation of server](Installation of server)
 
 ## Deployment
 
-[Starting the server](deployment/starting_server.md)
+[Starting the server](Starting the server)
 
-[Installation and configuration of Nginx](deployment/configure_nginx.md)
+[Installation and configuration of Nginx](Installation and configuration of Nginx)
 
-[Installation and configuration of Gorilla](deployment/configure_gorilla.md)
+[Installation and configuration of Gorilla](Configuration of Gorilla)
 
 ## Usage
 
