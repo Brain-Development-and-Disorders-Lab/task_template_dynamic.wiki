@@ -2,6 +2,8 @@
 
 ## Setup
 
+[Prerequisites](Prerequisites)
+
 [Virtual machine creation](Virtual-machine-creation)
 
 [SSH connection](SSH-connection)
