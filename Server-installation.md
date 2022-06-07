@@ -30,11 +30,11 @@ After downloading all files, a new directory will be present containing all of t
 
 There are multiple dependencies required to run the R version of the server. After ensuring that R is installed on the virtual machine, use the following command, substituting `<package>`, with the name of the package to install.
 
-```bash
+```Shell
 $ Rscript -e "install.packages('<package>')"
 ```
 
-The following packages are required by the R version of the server included in this repository:
+The following packages are the minimum requirements of the R server template file included in this repository:
 
 - `logger`
 - `jsonlite`
