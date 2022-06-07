@@ -24,6 +24,10 @@ To clone a private repository:
 
 After downloading all files, a new directory will be present containing all of the files from the repository. Navigate into the cloned repository directory before continuing.
 
+### Alternative methods
+
+For alternate file transfer methods, the cloud platform containing the virtual machine will likely have documentation for using tools such as `scp` or `sftp` to transfer the server files.
+
 ## Installing dependencies
 
 ### R
