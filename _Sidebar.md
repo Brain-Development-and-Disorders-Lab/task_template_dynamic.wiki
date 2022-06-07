@@ -8,9 +8,11 @@
 
 [SSH connection](SSH-connection)
 
-[Server installation](Server-installation)
+[Template implementation](Template-implementation)
 
 ## Deployment
+
+[Server installation](Server-installation)
 
 [Starting the server](Starting-the-server)
 
