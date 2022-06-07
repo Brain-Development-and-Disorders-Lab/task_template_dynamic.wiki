@@ -21,6 +21,7 @@
 ## Usage
 
 [Client integration (incomplete)](Client-integration)
+
 [Sending requests (incomplete)](Sending-requests)
 
 ## Troubleshooting
