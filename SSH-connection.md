@@ -12,14 +12,14 @@ To connect to the virtual machine, you will require the following information:
 | `<username>` | The username that you configured for the virtual machine. |
 | `<IP address>` | The IP address allocated to the virtual machine by the cloud platform. |
 
-Run the following command to connect to the virtual machine, substituting the relevant information:
+Run the following command in your terminal to connect to the virtual machine, substituting the relevant information:
 
-```bash
-ssh -i <certificate> <username>@<IP address>
+```Shell
+$ ssh -i <certificate> <username>@<IP address>
 ```
 
 Example command:
 
-```bash
-ssh -i ~/.ssh/certificate.pem henry@192.168.0.1
+```Shell
+$ ssh -i ~/.ssh/certificate.pem henry@192.168.0.1
 ```
