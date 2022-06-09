@@ -22,7 +22,7 @@
 
 ## Usage
 
-[Client integration (incomplete)](Client-integration)
+[Client integration](Client-integration)
 
 [Sending requests (incomplete)](Sending-requests)
 
