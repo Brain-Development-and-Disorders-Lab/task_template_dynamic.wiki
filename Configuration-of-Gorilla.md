@@ -1,8 +1,8 @@
 # Deployment - Configuration of Gorilla
 
-> Note: Most of this guide applies only to games under the Brain Development and Disorders Lab GitHub.
+> Note 1: Most of this guide applies only to games under the Brain Development and Disorders Lab GitHub.
 
-> Note: In this guide, you work primarily with the game, not the server.
+> Note 2: In this section of the guide, you work primarily with the game, not the server.
 
 To prepare for deployment to Gorilla, first follow the instructions in the game README.md file to install the Yarn package manager. Then, run the command `yarn` in the root directory of the game to install all dependencies for the game.
 
@@ -20,11 +20,13 @@ OR, for games that include a server component:
 $ yarn build:game 
 ```
 
-This will generate files in a `dist/` directory.
+This will generate build output files in a `dist/` directory.
 
 ## Uploading files to Gorilla
 
-Working in the `dist/` directory, a number of files may need to be uploaded to Gorilla. Upload the `index.js` file to the _Resources_ tab in the Gorilla task. If any images accompanied the task, they will have been placed in a separate `img/` directory. Upload the images to the _Stimuli_ tab in the Gorilla task.
+Working in the `dist/` directory, a number of files may need to be uploaded to Gorilla. Upload the `index.js` file to the _Resources_ tab in the Gorilla task.
+
+If any images accompanied the task, they will have been placed in a separate `img/` directory. Upload the images to the _Stimuli_ tab in the Gorilla task.
 
 ## Integration with Gorilla
 
