@@ -35,12 +35,18 @@ Considerations when obtaining domains:
 
 ### GitHub
 
+_Online_
+
 It is highly recommended that you use Git-based platform (such as [GitHub](https://github.com)) to manage your files and changes to the server source code. Additionally, usage of a platform such as GitHub will allow easier deployment of the source code to the virtual machine once the server is ready.
 
 ### Postman
 
+_MacOS, Linux, Windows_
+
 Once you have started the server on the virtual machine, [Postman](https://www.postman.com) is a tool that will facilitate testing the server functionality without interacting with the task. Postman allows you to construct requests to send to a remote resource, essentially allowing you to simulate a request to the server. This will allow you to confirm that the server is functioning correctly prior to interacting with the task.
 
-### iTerm2 (MacOS only)
+### iTerm2
+
+_MacOS_
 
 The MacOS Terminal application is OK out of the box, however [iTerm2](https://iterm2.com) is a Terminal emulator for MacOS that improves the experience of using the commandline. It is extensible via plugins and theming, and provides a number of utilities such as a configurable status bar and saved sessions.
