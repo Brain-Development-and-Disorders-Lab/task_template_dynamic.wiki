@@ -15,3 +15,5 @@ A troubleshooting guide is also included to hopefully address some common issues
 ## Assumptions
 
 - Some familiarity with the commandline will be useful.
+
+- In order to deploy the task to the Gorilla platform, this guide assumes the [Neurocog.js](https://github.com/Brain-Development-and-Disorders-Lab/Neurocog.js) library has been integrated with the neurocognitive task.
