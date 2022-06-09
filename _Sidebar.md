@@ -24,7 +24,7 @@
 
 [Client integration](Client-integration)
 
-[Sending requests (incomplete)](Sending-requests)
+[Sending requests](Sending-requests)
 
 ## Troubleshooting
 
