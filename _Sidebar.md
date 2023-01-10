@@ -1,4 +1,4 @@
-# [Home](home)
+# [Home](Home)
 
 ## Setup
 
