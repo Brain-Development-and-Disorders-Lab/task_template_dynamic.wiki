@@ -1,4 +1,6 @@
-# [Home](Home)
+# Sidebar
+
+[Home](Home)
 
 ## Setup
 
