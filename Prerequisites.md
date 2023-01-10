@@ -49,15 +49,3 @@ It is highly recommended that you use Git-based platform (such as [GitHub](https
 _MacOS, Linux, Windows_
 
 Once you have started the server on the virtual machine, [Postman](https://www.postman.com) is a tool that will facilitate testing the server functionality without interacting with the task. Postman allows you to construct requests to send to a remote resource, essentially allowing you to simulate a request to the server. This will allow you to confirm that the server is functioning correctly prior to interacting with the task.
-
-### Virtual machine
-
-Google Cloud Platform (GCP), Amazon Web Services (AWS), and Microsoft Azure are the three biggest cloud computing providers. Each provides services to deploy a 'virtual machine'. A virtual machine is a remote computing instance that is essentially a computer in the cloud. Virtual machines are typically accessed remotely via the terminal using the SSH protocol for secure access. You can read more about what a virtual machine is and how they work [here](https://azure.microsoft.com/en-us/overview/what-is-a-virtual-machine/).
-
-The virtual machine will function to host (and run) the script that you want to execute. You will need to start a virtual machine on your platform of choice. If you are using one of the three services mentioned above, each service offers a 'Data Science'-oriented virtual machine that will include setup of R and Python. A few of these virtual machine templates are listed below:
-
-- Amazon Web Services: [AWS Data Science Hub](https://aws.amazon.com/marketplace/pp/prodview-7b63hfgggngt4) (includes Python)
-- Microsoft Azure: [Data Science Virtual Machines](https://azure.microsoft.com/en-us/services/virtual-machines/data-science-virtual-machines/#product-overview) (includes R and Python)
-- Google Cloud Platform: [Deep Learning VM](https://cloud.google.com/deep-learning-vm) (includes Python)
-
-It is definitely not essential to create a virtual machine from a template, but it will mean you will need to install the required tools (such as R or Python) manually.
