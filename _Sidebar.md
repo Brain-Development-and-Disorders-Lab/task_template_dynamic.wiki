@@ -4,32 +4,24 @@
 
 [Prerequisites](Prerequisites)
 
-[Virtual machine creation](Virtual-machine-creation)
-
-[SSH connection](SSH-connection)
-
-[Template implementation](Template-implementation)
+[Customization]()
 
 ## Deployment
 
-[Server installation](Server-installation)
+[Preparing for deployment]()
 
-[Starting the server](Starting-the-server)
+[Online deployment]()
 
-[Installation and configuration of Nginx](Installation-and-configuration-of-Nginx)
-
-[Configuration of Gorilla](Configuration-of-Gorilla)
+[Offline deployment]()
 
 ## Usage
 
-[Client integration](Client-integration)
+[Task integration]()
 
-[Sending requests](Sending-requests)
+[Sending requests]()
 
 ## Troubleshooting
 
 [Testing the server with Postman (incomplete)](Testing-the-server-with-Postman)
 
 [CORS issues (incomplete)](CORS-issues)
-
-## [FAQs (incomplete)](FAQs)
