@@ -1,27 +1,27 @@
-## [Home](home)
+# [Home](home)
 
 ## Setup
 
 [Prerequisites](Prerequisites)
 
-[Customization]()
+[Customization](Customization)
 
 ## Deployment
 
-[Preparing for deployment]()
+[Preparing for deployment](Preparing-for-deployment)
 
-[Online deployment]()
+[Online deployment](Online-deployment)
 
-[Offline deployment]()
+[Offline deployment](Offline-deployment)
 
 ## Usage
 
-[Task integration]()
+[Task integration](Task-integration)
 
-[Sending requests]()
+[Sending requests](Sending-requests)
 
 ## Troubleshooting
 
-[Testing the server with Postman (incomplete)](Testing-the-server-with-Postman)
+[Testing the server with Postman](Testing-the-server-with-Postman)
 
-[CORS issues (incomplete)](CORS-issues)
+[CORS issues](CORS-issues)
