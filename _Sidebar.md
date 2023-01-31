@@ -10,11 +10,9 @@
 
 ## Deployment
 
-[Preparing for deployment](Preparing-for-deployment)
+[Offline deployment](Offline-deployment)
 
 [Online deployment](Online-deployment)
-
-[Offline deployment](Offline-deployment)
 
 ## Usage
 
