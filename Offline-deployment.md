@@ -1,16 +1,14 @@
 # Offline deployment
 
-There are multiple use cases for deploying a server offline. The most likely use case is to deliver a task in-person rather than remotely online. Deploying the server offline only requires a set of simple steps. The listed [prerequisites](Prequisites) are not required for offline deployment or testing.
+Despite this solution primarily targeting online cognitive tasks, there are multiple use cases for deploying a server offline. The most likely use case is to deliver a cognitive task in-person rather than online. The documented [prerequisites](Prequisites) are not required for offline deployment or testing.
 
-## Deployment
-
-Simply run the `docker compose` command to start the containers:
+Run the `docker compose` command in the root directory of the repository to start the containers:
 
 ```Bash
-$ docker compose up
+$ docker compose up --build
 ```
 
-After a brief start-up period, a message similar to the following should be visible in the terminal:
+After a brief start-up period, messages including the following should be visible in the terminal:
 
 ```Text
 container-backend-1  | -- running Rserve in this R session (pid=1), 2 server(s) --

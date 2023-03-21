@@ -6,7 +6,7 @@
 
 [Prerequisites](Prerequisites)
 
-[Customization](Customization)
+[Customization](Server customization)
 
 ## Deployment
 
