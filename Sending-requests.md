@@ -1,6 +1,6 @@
-# Usage - Sending requests
+# Sending requests
 
-As discussed in [Client integration](client-integration), the `client` class provides a basic API for sending requests to the server. Additionally, the `Client.submit` function is introduced.
+In an online task implemented using JavaScript, there are multiple approaches to sending requests to remote servers from the browser. In order to communicate with the R server, data must be packaged into the request body.
 
 ## Setup parameters
 
@@ -16,29 +16,4 @@ const params = {
     {3: "a"},
   ]
 };
-```
-
-## Define callbacks
-
-Both a success and error callback should be implemented. The success callback, called once a response from the server has been received, should invoke or resume the execution of the game. The error callback, called when any issues with the communication occur, could terminate the game or redirect the participant.
-
-```JavaScript
-// Define the success callback
-function successCallback(received) {
-  console.log("Received:", received);
-  // Continue...
-}
-
-// Define the error callback
-function errorCallback(error) {
-  console.error("Error:", error);
-}
-```
-
-## Establishing communication
-
-To initialize communication with the server, call the `Client.submit` function using the three parameters defined above. Use an existing instance of the `Client` class configured to communicate with your endpoint.
-
-```JavaScript
-client.submit(params, successCallback, errorCallback);
 ```

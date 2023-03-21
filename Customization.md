@@ -1,31 +1,35 @@
 # Server customization
 
-> The R server passes any received data to a custom function. This custom function, alongside some server parameters should be customized prior to deployment.
+> Behind a web server, the RestRserve endpoint passes received data to a "compute" function. This function, alongside some server parameters should be configured prior to deployment.
 
 ## Configuration
 
 ### `config.yml`
 
-The `config.yml` file is used to configure important server parameters. It contains the following parameters:
+Located in the `container/server` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/container/server/config.yml). Used to configure shared parameters between the `Nginx` web server and the `RestRserve` REST API server. Expects the following parameters:
 
-- `endpoint`: This is the path by which the R server endpoint will be accessible in addition to the domain name. For example, if the value is `/task` and the domain name is `test.wustl.edu`, then the R server endpoint will be accessible at `test.wustl.edu/task`. An endpoint name should be one word and descriptive.
-- `custom_function`: The name of the file containing the `custom_function`.
-- `port`: Specify the port number for the R server to listen and communicate on locally. This must be specified so that the proxy server can route all requests and communication between the outside world and the R server.
-- `output`: The default folder to store any generated data files.
+- `endpoint`: Relative URL path to access server, an extension to the domain name. For example, if the `endpoint` is `/task` and the domain name is `test.wustl.edu`, then RestRserve will be accessible at `test.wustl.edu/task`. An endpoint is typically one indicative word.
+- `compute_function`: File system path to the `compute_function.R` file, relative to the location of `config.yml`.
+- `port`: Port number for RestRserve to listen and communicate on locally. Specified to route communications between RestRserve and the Nginx web server.
+- `output`: Path to default folder to store log files.
 
-The changes to `config.yml` are propogated into the R server source code (`start.R`). The default values are shown below:
+Values in `config.yml` are propogated into the R server source code (`start.R`).
+
+**Default values:**
 
 ```yaml
 default:
   endpoint: "/task"
-  custom_function: "custom_function.R"
+  compute_function: "compute_function.R"
   port: 8000
   output: "data"
 ```
 
 ### `nginx.conf`
 
-The `nginx.conf` file must be modified in conjunction with `config.yml`. Lines 21 - 27 define parameters for the proxy enabling the endpoint, and the default values are shown below:
+Located in the `container` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/container/nginx.conf), `nginx.conf` must be modified similarly to `config.yml`. Lines 21 - 27 define parameters for the proxy enabling the endpoint.
+
+**Default values:**
 
 ```nginx
 server {
@@ -37,7 +41,9 @@ server {
 }
 ```
 
-If the value of `endpoint` has been updated in `config.yml`, `<endpoint>` should be replaced with the path (including the `/`). If the value of `port` has been updated in `config.yml`, `<port>` should be replaced with the port value.
+`<endpoint>` should be replaced with the path (including the `/`) specified in `config.yml`. `<port>` should be replaced with the port value specified in `config.yml`.
+
+**Template:**
 
 ```nginx
 server {
@@ -49,25 +55,23 @@ server {
 }
 ```
 
-## Custom function
+Leave the remaining contents of `nginx.conf` unchanged.
 
-The `custom_function.R` file contains a skeleton R function that expects a collection of parameters and simply returns these parameters (shown below).
+## Compute function
+
+`compute_function.R` contains an empty R function that expects one parameter, request data.
 
 ```R
-custom_function <- function(parameters) {
-  # The content of this function should parse the received parameters
-  # and execute whatever computations are required
-
-  # Implement functionality here...
-
-  # Return a list() or single value
-  parameters
+compute_function <- function(request_data) {
+  # The content of this function should parse the received request body
+  # and execute computations and transformations as required
+  request_data
 }
 ```
 
-When a request is sent to and received by the R server, the server library processes the request and feeds the parameters specified in the request body to `custom_function`. You can expect `parameters` to be a `list()` of key-value pairs matching the parameters specified in the request body.
+When a request is passed on from Nginx, RestRserve extracts and clean the request data before passing it to `compute_function`. `request_data` is a `list()` of key-value pairs containing parameters specified in the request body.
 
-Any code can be written inside this function to manipulate these parameters. Ensure that another set of values (or just a single value) is returned at the end of the function. The return value will be automatically packaged and returned by the server to the task.
+Implement any data transformations or computations desired in this function. Ensure that the  output (or just a single value) is returned at the end of `compute_function`. This value will be packaged by RestRserve and passed to Nginx, which returns a response to the task.
 
 ## Example
 
@@ -107,4 +111,12 @@ Some assumptions need to be made about the parameters passed in the body of the 
 custom_function <- function(parameters) {
   as.numeric(parameters$a) + as.numeric(parameters$b)
 }
+```
+
+### Tying it all together
+
+After each of those files have been modified, use the `docker compose` CLI in the same directory as the `docker-compose.yml` file to start the Docker containers.
+
+```Bash
+$ docker compose up
 ```

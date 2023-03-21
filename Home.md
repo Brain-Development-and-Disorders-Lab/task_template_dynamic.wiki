@@ -1,13 +1,13 @@
-# Wiki Home 🏠
+# Home 🏠
 
-This guide outlines the prerequisites and steps to deploy a containerized R server that can be used to implement dynamic behavior in online tasks.
+This wiki describes the prerequisites and steps to configure and deploy the template solution implemented in this repository. As discussed in the README, this solution is focused on providing a reproducible server deployment to enable dynamic behavior in online cognitive tasks.
 
-The guide breaks the process down into three main sections:
+The wiki is separated into three main sections:
 
-1. **Setup**: Establishing prerequisites, preparing resources, and extending the template repository.
+1. **Setup**: Establishing prerequisites, preparing resources, and implementing changes to the template repository.
 
-2. **Deployment**: Configuring and deploying the containers.
+2. **Deployment**: Configuring and deploying the solution.
 
-3. **Usage**: Describes how to interact with the server from an online task.
+3. **Usage**: Integrating an online cognitive task and interacting with the deployment.
 
-A troubleshooting guide is also included to hopefully address some common issues that can be encountered. See the sidebar for the detailed contents of this wiki.
+A troubleshooting guide is also included to hopefully address issues that may be encountered during the above sections.
