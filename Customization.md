@@ -4,7 +4,7 @@
 
 ## Configuration
 
-### `config.yml`
+### File: `config.yml`
 
 Located in the `container/server` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/container/server/config.yml). Used to configure shared parameters between the `Nginx` web server and the `RestRserve` REST API server. Expects the following parameters:
 
@@ -25,7 +25,7 @@ default:
   output: "data"
 ```
 
-### `nginx.conf`
+### File: `nginx.conf`
 
 Located in the `container` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/container/nginx.conf), `nginx.conf` must be modified similarly to `config.yml`. Lines 21 - 27 define parameters for the proxy enabling the endpoint.
 
@@ -57,7 +57,7 @@ server {
 
 Leave the remaining contents of `nginx.conf` unchanged.
 
-## Compute function
+### Compute function
 
 `compute_function.R` contains an empty R function that expects one parameter, request data.
 
@@ -75,7 +75,7 @@ Implement any data transformations or computations desired in this function. Ens
 
 ## Example
 
-Let's configure the server in a situation where we simply want to add two numbers together. The request to the server will contain two parameters, `a` and `b`, two integers to be added together. We also want the endpoint to be more descriptive than the default '`/task`'. After making changes to the three files described below, the Docker service can be started!
+Let's configure the server in a situation where we simply want to add two numbers together. The request to the server will contain two parameters, `a` and `b`, two integers to be added together. We also want the endpoint to be more descriptive than the default "`/task`". After making changes to the three files described below, the Docker service can be started.
 
 ### Example: `config.yml`
 
@@ -103,13 +103,14 @@ server {
 }
 ```
 
-### Example: `custom_function.R`
+### Example: `compute_function.R`
 
-Some assumptions need to be made about the parameters passed in the body of the request to the custom function. In this case, let's assume that two parameters are specified, `a` and `b`. These will be passed inside the `parameters` object to `custom_function`, and the result of adding `a` and `b` can be returned:
+Some assumptions need to be made about the parameters passed in the body of the request to the custom function. In this case, let's assume that two parameters are specified, `a` and `b`. These will be passed inside the `request_data` object to `compute_function`, and the result of adding `a` and `b` can be returned:
 
 ```R
-custom_function <- function(parameters) {
-  as.numeric(parameters$a) + as.numeric(parameters$b)
+compute_function <- function(request_data) {
+  # Return the output of adding a and b
+  as.numeric(request_data$a) + as.numeric(request_data$b)
 }
 ```
 
