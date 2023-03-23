@@ -17,7 +17,7 @@ container-backend-1  | -- running Rserve in this R session (pid=1), 2 server(s) 
 container-backend-1  | (This session will block until Rserve is shut down)
 ```
 
-The server will be accessible at `localhost:8080/<endpoint>`, `<endpoint>` being specified in `config.yml` and `nginx.conf`. Offline deployment is a way to test the functionality of the server prior to deploying the server online. It is encouraged to test the server behavior offline prior to online deployment, see the [testing](Testing) documentation for further information.
+The server will be accessible at `localhost/<endpoint>`, `<endpoint>` being specified in `config.yml` and `nginx.conf`. Offline deployment is a way to test the functionality of the server prior to deploying the server online. It is encouraged to test the server behavior offline prior to online deployment, see the [testing](Testing) documentation for further information.
 
 The specific details of the steps to deploy the server online vary depending on the target cloud computing platform, however the general process is identical.
 
@@ -26,8 +26,6 @@ While not an extensive list of functionality to test, test cases should examine:
 - Server response to invalid input (empty requests, invalid requests)
 - Server response to basic valid input
 - Server response to complex valid input
-
-Aside from the server functionality, check that server starts with no issues. See the [offline deployment](Offline-deployment) guide for steps to starting and running the server offline.
 
 > ⚠️ Before you continue, ensure there are no issues operating the server offline.
 
@@ -55,6 +53,6 @@ The domain name should be configured to point to the static IP address. This can
 
 Postman can be used to test the server once steps 1-3 have been completed. Using Postman allows the test cases listed in step 1 to be run on the server once it has been deployed.
 
-In addition to this testing, the server should be tested using the online cognitive task itself. The task should be able to communicate with the server and have no issues with CORS. See [Task integration](Task-integration) for guidance on implementing communication between the task and the server.
+In addition to this testing, the server should be tested using the online cognitive task itself. The task should be able to communicate with the server and have no issues with CORS. See [Integration](Integration) for guidance on implementing communication between the task and the server.
 
 > ⚠️ Before you continue, ensure the server and the online cognitive task communicate.

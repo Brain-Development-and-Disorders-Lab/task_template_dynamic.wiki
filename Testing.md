@@ -4,4 +4,4 @@ The easiest method of testing server functionality, online or offline, is to use
 
 <img src="img/Postman_Landing.png">
 
-The request protocol (GET, POST) can be specified alongisde the destination URL, and contents of the request can be specified under the _Params_ tab. After sending the request, the console will display the server's response or any errors that occur.
+The request protocol (GET, POST) can be specified alongisde the destination URL, and contents of the request (in key-value format) can be specified under the _Params_ tab. After sending the request, the console will display the server's response or any errors that occur.

@@ -6,7 +6,7 @@
 
 ### File: `config.yml`
 
-Located in the `container/server` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/container/server/config.yml). Used to configure shared parameters between the `Nginx` web server and the `RestRserve` REST API server. Expects the following parameters:
+Located in the `container/server` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/server/config.yml). Used to configure shared parameters between the `Nginx` web server and the `RestRserve` REST API server. Expects the following parameters:
 
 - `endpoint`: Relative URL path to access server, an extension to the domain name. For example, if the `endpoint` is `/task` and the domain name is `test.wustl.edu`, then RestRserve will be accessible at `test.wustl.edu/task`. An endpoint is typically one indicative word.
 - `compute_function`: File system path to the `compute_function.R` file, relative to the location of `config.yml`.
@@ -27,7 +27,7 @@ default:
 
 ### File: `nginx.conf`
 
-Located in the `container` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/container/nginx.conf), `nginx.conf` must be modified similarly to `config.yml`. Lines 21 - 27 define parameters for the proxy enabling the endpoint.
+Located in the `container` [subdirectory](https://github.com/Brain-Development-and-Disorders-Lab/task_template_dynamic/blob/main/server/nginx.conf), `nginx.conf` must be modified similarly to `config.yml`. Lines 21 - 27 define parameters for the proxy enabling the endpoint.
 
 **Default values:**
 

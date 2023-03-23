@@ -14,7 +14,7 @@ To integrate the server functionality with a cognitive task, the task must imple
 JavaScript itself provides functionality to send requests asynchronously without the need for additional libraries.
 
 ```JavaScript
-const response = fetch("http://localhost:8080/task", {
+const response = fetch("http://localhost/task", {
     headers: {
       "Content-Type": "application/json",
     },
@@ -33,7 +33,7 @@ The Axios library packages this functionality into a straighforward set of funct
 
 ```JavaScript
 // Example using Axios
-const response = axios.get("http://localhost:8080/task", {
+const response = axios.get("http://localhost/task", {
     params: data,
   })
   .then((response) => {

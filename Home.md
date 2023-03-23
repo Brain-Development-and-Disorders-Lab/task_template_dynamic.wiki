@@ -8,4 +8,4 @@ The wiki is separated into three sections:
 
 2. **Deployment**: Configuring and deploying the solution.
 
-3. **Usage**: Integrating an online cognitive task and interacting with the deployment.
+3. **Usage**: Integrating an online cognitive task and interacting with the server.
