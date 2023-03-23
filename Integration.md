@@ -9,18 +9,37 @@ To integrate the server functionality with a cognitive task, the task must imple
 
 ## Sending Requests
 
-### Libraries and Tools
-
 > ⚠️ Sending request and awaiting responses in JavaScript is an asynchronous operation and may require refactoring of source code to ensure the cognitive task is halted while awaiting a response from the server.
 
 JavaScript itself provides functionality to send requests asynchronously without the need for additional libraries.
 
 ```JavaScript
-// Example using fetch()
+const response = fetch("http://localhost:8080/task", {
+    headers: {
+      "Content-Type": "application/json",
+    },
+    // Pass data in the request body
+    body: JSON.stringify(data),
+  })
+  .then((response) => {
+    // Parse and return the response from the server
+    return response.json();
+  });
 ```
+
+You can read more about the Fetch API [here](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch).
 
 The Axios library packages this functionality into a straighforward set of functions and parameters, and is a good alternative to the default JavaScript implementation.
 
 ```JavaScript
 // Example using Axios
+const response = axios.get("http://localhost:8080/task", {
+    params: data,
+  })
+  .then((response) => {
+    // Parse and return the response from the server
+    return response.json();
+  });
 ```
+
+You can read more about the Axios library [here](https://axios-http.com/docs/intro).

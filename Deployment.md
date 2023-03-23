@@ -1,10 +1,25 @@
-# Online deployment
+# Deployment
 
-It is encouraged to test the server behavior [offline](Offline-deployment) prior to online deployment.
+> Despite this solution primarily targeting online cognitive tasks, there are multiple use cases for deploying a server offline as well as online. The most likely use case is to deliver a cognitive task in-person rather than online. The documented [prerequisites](Prequisites) are not required for offline deployment or testing.
+
+## Offline deployment and testing
+
+Run a `docker compose` command in the root directory of the repository to start the Docker containers:
+
+```Bash
+$ docker compose up --build
+```
+
+After a brief start-up period, messages including the following should be visible in the terminal:
+
+```Text
+container-backend-1  | -- running Rserve in this R session (pid=1), 2 server(s) --
+container-backend-1  | (This session will block until Rserve is shut down)
+```
+
+The server will be accessible at `localhost:8080/<endpoint>`, `<endpoint>` being specified in `config.yml` and `nginx.conf`. Offline deployment is a way to test the functionality of the server prior to deploying the server online. It is encouraged to test the server behavior offline prior to online deployment, see the [testing](Testing) documentation for further information.
 
 The specific details of the steps to deploy the server online vary depending on the target cloud computing platform, however the general process is identical.
-
-## Offline testing
 
 While not an extensive list of functionality to test, test cases should examine:
 
@@ -14,9 +29,9 @@ While not an extensive list of functionality to test, test cases should examine:
 
 Aside from the server functionality, check that server starts with no issues. See the [offline deployment](Offline-deployment) guide for steps to starting and running the server offline.
 
-⚠️ Before you continue, ensure there are no issues operating the server offline.
+> ⚠️ Before you continue, ensure there are no issues operating the server offline.
 
-## Docker deployment
+## Online deployment
 
 > ℹ️ This step varies depending on the selected cloud computing platform. Refer to resources provided by the platform for specific guidance to deploying and managing the Docker containers.
 

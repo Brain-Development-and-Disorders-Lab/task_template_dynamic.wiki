@@ -6,22 +6,14 @@
 
 [Prerequisites](Prerequisites)
 
-[Customization](Server customization)
-
-## Deployment
-
-[Offline deployment](Offline-deployment)
-
-[Online deployment](Online-deployment)
+[Customization](Customization)
 
 ## Usage
 
-[Task integration](Task-integration)
+[Deployment](Offline-deployment)
 
-[Sending requests](Sending-requests)
+[Integration](Integration)
 
 ## Troubleshooting
 
-[Testing the server with Postman](Testing-the-server-with-Postman)
-
-[CORS issues](CORS-issues)
+[Testing the server](Testing)

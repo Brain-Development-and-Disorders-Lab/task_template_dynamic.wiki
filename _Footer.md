@@ -1,3 +1,5 @@
-**Questions? Suggestions? Please reach out or file a new issue under this repository.**
+**Feedback? Questions? Please reach out or create an issue under this repository.**
 
-_Brain Development and Disorders Lab, Washington University in St. Louis_
+Lab Website: [Brain Development and Disorders Lab](https://sites.wustl.edu/richardslab/)
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
