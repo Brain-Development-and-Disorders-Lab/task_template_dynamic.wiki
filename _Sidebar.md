@@ -10,10 +10,10 @@
 
 ## Usage
 
-[Deployment](Offline-deployment)
+[Deployment](Deployment)
 
 [Integration](Integration)
 
 ## Troubleshooting
 
-[Testing the server](Testing)
+[Testing the deployment](Testing)

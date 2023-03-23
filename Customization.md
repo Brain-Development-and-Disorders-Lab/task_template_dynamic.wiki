@@ -73,23 +73,23 @@ When a request is passed on from Nginx, RestRserve extracts and clean the reques
 
 Implement any data transformations or computations desired in this function. Ensure that the  output (or just a single value) is returned at the end of `compute_function`. This value will be packaged by RestRserve and passed to Nginx, which returns a response to the task.
 
-## Example
+## Example: Adding two numbers
 
 Let's configure the server in a situation where we simply want to add two numbers together. The request to the server will contain two parameters, `a` and `b`, two integers to be added together. We also want the endpoint to be more descriptive than the default "`/task`". After making changes to the three files described below, the Docker service can be started.
 
-### Example: `config.yml`
+### `config.yml`
 
 To use the endpoint `/add` instead, we need to change the value of `endpoint` to `/add`. The remaining parameters can be left unchanged. The resulting file will contain:
 
 ```yaml
 default:
   endpoint: "/add"
-  custom_function: "custom_function.R"
+  compute_function: "compute_function.R"
   port: 8000
   output: "data"
 ```
 
-### Example: `nginx.conf`
+### `nginx.conf`
 
 Since we have changed the endpoint, we must also change the proxy configuration. Update the endpoint specified in the configuration so the resulting file looks like this:
 
@@ -103,7 +103,7 @@ server {
 }
 ```
 
-### Example: `compute_function.R`
+### `compute_function.R`
 
 Some assumptions need to be made about the parameters passed in the body of the request to the custom function. In this case, let's assume that two parameters are specified, `a` and `b`. These will be passed inside the `request_data` object to `compute_function`, and the result of adding `a` and `b` can be returned:
 
@@ -114,10 +114,6 @@ compute_function <- function(request_data) {
 }
 ```
 
-### Tying it all together
+### Deployment
 
-After each of those files have been modified, use the `docker compose` CLI in the same directory as the `docker-compose.yml` file to start the Docker containers.
-
-```Bash
-$ docker compose up
-```
+See the [deployment](Deployment) documentation for instructions to deploy this example or another implementation of this template.
