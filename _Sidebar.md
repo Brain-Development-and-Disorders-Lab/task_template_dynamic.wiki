@@ -14,6 +14,4 @@
 
 [Integration](Integration)
 
-## Troubleshooting
-
-[Testing the deployment](Testing)
+[Testing](Testing)
